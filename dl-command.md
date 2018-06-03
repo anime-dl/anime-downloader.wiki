@@ -1,6 +1,10 @@
 # `anime dl`
 
-Anime downloader has two sub commands, `dl` and `watch`.
+### Supported sites
+
+- 9anime
+- KissAnime [cloudflare]
+- KissCartoon [cloudflare]
 
 Run `anime dl --help` for help text on `dl` subcommand.
 
@@ -13,15 +17,13 @@ Usage: anime dl [OPTIONS] ANIME_URL
 Options:
   -e, --episodes <int>:<int>      Range of anime you want to download in the
                                   form <start>:<end>
-  -p, --save-playlist             If flag is set, saves the stream urls in an
-                                  m3u file instead of downloading
   -u, --url                       If flag is set, prints the stream url
                                   instead of downloading
   --play PLAYER                   Streams in the specified player
-  --no-download                   Retrieve without downloading
-  --download-dir TEXT             Specifiy the directory to download to
+  --skip-download                 Retrieve without downloading
+  --download-dir PATH             Specifiy the directory to download to
   -q, --quality [360p|480p|720p]  Specify the quality of episode. Default-720p
-  -f, --force                     Force downloads even if file exists
+  -f, --force-download            Force downloads even if file exists
   -ll, --log-level [DEBUG|INFO|WARNING|ERROR]
                                   Sets the level of logger
   --help                          Show this message and exit.
@@ -31,7 +33,7 @@ You can use this tool to search and download or download directly from the url.
 
 #### Search and download
 
-- To search and download all episodes.
+- To search and download all episodes. This searches only on 9anime for now.
 ```bash
 anime dl 'code geass'
 ```
