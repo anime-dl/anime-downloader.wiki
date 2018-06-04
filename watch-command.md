@@ -6,6 +6,13 @@
 
 **NOTE:** You need [mpv](https://mpv.io/) to use this subcommand.
 
+```
+CONTROLS IN MPV:
+> : Next episode
+< : Previous episode
+q : Quit
+```
+
 ## `anime watch --new`
 
 This command adds an anime to your watch list. 
