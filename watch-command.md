@@ -1,5 +1,7 @@
 # `watch`
 
+![gif](https://thumbs.gfycat.com/FrailSmallGosling-size_restricted.gif)
+
 `anime watch` can be a all in one solution for your anime needs. Currently only supports 9anime.
 
 `watch` will track your progress through an anime and thus make your life easier.
