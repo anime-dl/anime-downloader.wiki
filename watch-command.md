@@ -14,7 +14,28 @@ CONTROLS IN MPV:
 < : Previous episode
 q : Quit
 ```
+```
+$ anime watch --help
+Usage: anime watch [OPTIONS] [ANIME_NAME]
 
+  With watch you can keep track of any anime you watch.
+
+  Available Commands after selection of an anime: 
+	set    : set episodes_done and title. Ex: set episodes_done=3
+	remove : remove selected anime from watch list
+	update : Update the episodes of the currrent anime
+	watch  : Watch selected anime
+
+Options:
+  -n, --new                       Create a new anime to watch
+  -l, --list                      List all animes in watch list
+  -r, --remove                    Remove the specified anime
+  -q, --quality [360p|480p|720p|1080p]
+                                  Specify the quality of episode.
+  -ll, --log-level [DEBUG|INFO|WARNING|ERROR]
+                                  Sets the level of logger
+  --help                          Show this message and exit.
+```
 ## `anime watch --new`
 
 This command adds an anime to your watch list. 
@@ -48,6 +69,15 @@ $ anime watch --list
  SlNo |                Name                 |   Eps    |    Type   
 -----------------------------------------------------------------
     1 | Code Geass: Lelouch of the Rebellio |    0/25  | TV Series 
+```
+
+You can select an anime from this list and perform an action on it.
+```
+Available Commands after selection of an anime:
+  set    : set episodes_done and title. Ex: set episodes_done=3
+  remove : remove selected anime from watch list
+  update : Update the episodes of the currrent anime
+  watch  : Watch selected anime
 ```
 
 ## `anime watch <anime_name>`
