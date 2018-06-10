@@ -1,12 +1,14 @@
 Welcome to the anime-downloader wiki!
 
-Here you can find documentation on `watch` and `dl` commands of anime-downloader. anime-downloader can be also used as a package. But right now, the documentation for that is scarce. 
+If you have trouble installing, see [installation instructions](https://github.com/vn-ki/anime-downloader/wiki/Installation).
 
-There is a user configurable file for setting the default download directory, quality etc.
+Here you can find documentation on `watch` and `dl` commands of anime-downloader. 
 
-On Linux, you can find it in `~/.config/anime-downloader`.
+- [`dl` subcommand](https://github.com/vn-ki/anime-downloader/wiki/dl-command): `dl` allows you download anime from the sources mentioned in the readme.
+- [`watch` subcommand](https://github.com/vn-ki/anime-downloader/wiki/watch-command): `watch` manages your anime list and can do a lot of things, including downloading.
+- [Configuration](https://github.com/vn-ki/anime-downloader/wiki/Config): The options which can be configured using the json file.
+- anime-downloader can be also used as a package. But right now, the documentation for that is scarce. 
 
-On Windows, it is probably under `AppData`
 
 ### Note for windows users
 
