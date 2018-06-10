@@ -25,6 +25,7 @@ Usage: anime watch [OPTIONS] [ANIME_NAME]
 	remove : remove selected anime from watch list
 	update : Update the episodes of the currrent anime
 	watch  : Watch selected anime
+    download : Download episodes of selected anime
 
 Options:
   -n, --new                       Create a new anime to watch
@@ -78,7 +79,9 @@ Available Commands after selection of an anime:
   remove : remove selected anime from watch list
   update : Update the episodes of the currrent anime
   watch  : Watch selected anime
+  download : Download episodes of selected anime
 ```
+- `download`: Just typing downloads, downloads the remaining episodes to be watched. `download :12` downloads episodes from episode to watched till episode 12. `download 3:` downloads all episode from 3 (excluding) till the end of anime.
 
 ## `anime watch <anime_name>`
 
