@@ -2,8 +2,9 @@
 
 You can configure the tool to suit your needs by using `config.json`.
 
-You can find it in `~/.config/anime-downloader` for linux.
-On windows, probably under AppData.
+This can be found under:
+`~/.config/anime-downloader` on Linux
+`C:\Users\[Username]\AppData\Roaming\anime downloader` on Windows
 
 You can override the settings in the `config.json`, with command line arguments.
 
