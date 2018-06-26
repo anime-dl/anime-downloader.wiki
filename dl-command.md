@@ -5,6 +5,7 @@
 - 9anime
 - KissAnime [cloudflare]
 - KissCartoon [cloudflare]
+- gogoanime
 
 Run `anime dl --help` for help text on `dl` subcommand.
 
@@ -22,10 +23,14 @@ Options:
   --play PLAYER                   Streams in the specified player
   --skip-download                 Retrieve without downloading
   --download-dir PATH             Specifiy the directory to download to
-  -q, --quality [360p|480p|720p]  Specify the quality of episode. Default-720p
+  -q, --quality [360p|480p|720p|1080p]
+                                  Specify the quality of episode. Default-720p
   -f, --force-download            Force downloads even if file exists
   -ll, --log-level [DEBUG|INFO|WARNING|ERROR]
                                   Sets the level of logger
+  -ff, --file-format TEXT         Format for how the files to be downloaded be
+                                  named.
+  --provider [9anime|kissanime]   The anime provider (website) for search.
   --help                          Show this message and exit.
 ```
 
@@ -33,9 +38,13 @@ You can use this tool to search and download or download directly from the url.
 
 #### Search and download
 
-- To search and download all episodes. This searches only on 9anime for now.
+- To search and download all episodes. 
 ```bash
 anime dl 'code geass'
+```
+To search on kissanime,
+```bash
+anime dl 'code geass' --provider kissanime
 ```
 *NOTE: The above command shows the search results (which would fit you're terminal size :innocent:) and you can select the desired result.*
 
