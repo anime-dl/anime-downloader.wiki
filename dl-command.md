@@ -28,13 +28,21 @@ Options:
   -f, --force-download            Force downloads even if file exists
   -ll, --log-level [DEBUG|INFO|WARNING|ERROR]
                                   Sets the level of logger
-  -ff, --file-format TEXT         Format for how the files to be downloaded be
+  -ff, --file-format FORMAT STRING
+                                  Format for how the files to be downloaded be
                                   named.
   --provider [9anime|kissanime]   The anime provider (website) for search.
+  -xd, --external-downloader DOWNLOAD COMMAND
+                                  Use an external downloader command to
+                                  download. Use "{aria2}" to use aria2 as
+                                  downloader. See github wiki.
   --help                          Show this message and exit.
 ```
 
 You can use this tool to search and download or download directly from the url.
+
+**It is recommended to use the external downloader functionality with aria2c because it will be faster than the internal downloader**: Use the argument `-xd "{aria2}"`
+
 
 #### Search and download
 
