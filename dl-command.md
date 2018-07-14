@@ -59,25 +59,25 @@ anime dl 'code geass' --provider kissanime
 #### Download directly
 - To download Fullmetal Alchemist: Brotherhood all episodes
 ```
-anime dl 'https://9anime.is/watch/fullmetal-alchemist-brotherhood.0r7/j69y93'
+anime dl 'https://www7.9anime.is/watch/fullmetal-alchemist-brotherhood.0r7/j69y93'
 ```
 
 - To download Fullmetal Alchemist: Brotherhood episode 1
 ```
-anime dl 'https://9anime.is/watch/fullmetal-alchemist-brotherhood.0r7/j69y93' --episodes 1
+anime dl 'https://www7.9anime.is/watch/fullmetal-alchemist-brotherhood.0r7/j69y93' --episodes 1
 ```
 
 - To download Fullmetal Alchemist: Brotherhood episode 1 to 20
 ```
-anime dl 'https://9anime.is/watch/fullmetal-alchemist-brotherhood.0r7/j69y93' --episodes 1:21
+anime dl 'https://www7.9anime.is/watch/fullmetal-alchemist-brotherhood.0r7/j69y93' --episodes 1:21
 ```
 
 - To get stream url of Fullmetal Alchemist: Brotherhood episode 1.
 ```
-anime dl 'https://9anime.is/watch/fullmetal-alchemist-brotherhood.0r7/j69y93' --url --episodes 1
+anime dl 'https://www7.9anime.is/watch/fullmetal-alchemist-brotherhood.0r7/j69y93' --url --episodes 1
 ```
 
 - To play using vlc. (On windows use path to exe)
 ```
-anime dl 'https://9anime.is/watch/fullmetal-alchemist-brotherhood.0r7/j69y93' --play vlc --episodes 1
+anime dl 'https://www7.9anime.is/watch/fullmetal-alchemist-brotherhood.0r7/j69y93' --play vlc --episodes 1
 ```
