@@ -1,12 +1,5 @@
 # `anime dl`
 
-### Supported sites
-
-- 9anime
-- KissAnime [cloudflare]
-- KissCartoon [cloudflare]
-- gogoanime
-
 Run `anime dl --help` for help text on `dl` subcommand.
 
 ```
