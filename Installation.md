@@ -1,6 +1,6 @@
 ## Installation
 
-The following are extended installation instructions for Windows and Linux users.
+The following are extended installation instructions for Windows and Linux users. (For windows choco users, scroll to last)
 
 ### Windows
 
@@ -31,3 +31,30 @@ pip install anime-downloader[cloudflare]
 ```
 - Enjoy. 
 - You can download mpv with your package manager. You can follow [this guide](http://ubuntuhandbook.org/index.php/2017/12/install-mpv-0-28-0-in-ubuntu-18-04-16-04/), to install it on ubuntu.
+
+### Windows via `choco`
+
+> Contributed by @1ijack
+
+- Using the [Chocolatey](https://chocolatey.org/install) Package manager (via Windows Nuget) to 
+  - Install these pre-reqs: [git](https://chocolatey.org/packages/git) [python3](https://chocolatey.org/packages/python3) [aria2](https://chocolatey.org/packages/aria2) [mpv](https://chocolatey.org/packages/mpv)
+  - Refresh/Update environment changes (choco `refreshenv` command)
+  - clone this repository to `[C:]\Users\[USERNAME]\anime-downloader`
+  - setup/build anime-downloader from `"%userprofile%\anime-downloader"`
+  - run `anime watch` command
+
+- the `choco install` command SHOULD be run with an administrator privledged `cmd.exe` console: 
+  - `[WindowsKey] > "cmd.exe" > [Shift]+[Ctrl]+[Enter] > (Click "Yes")`
+```
+choco install -y git python3 aria2 mpv
+```
+- the rest of the commands SHOULD be run in an un-privledged/normal `cmd.exe` console: 
+  - `[WindowsKey] > "cmd.exe" > [Enter]`
+```
+refreshenv
+git clone https://github.com/vn-ki/anime-downloader "%userprofile%\anime-downloader"
+cd /d "%userprofile%\anime-downloader"
+setup.py build
+setup.py install
+anime watch "[insert anime title here]"
+```
