@@ -32,7 +32,20 @@ pip install anime-downloader[cloudflare]
 - Enjoy. 
 - You can download mpv with your package manager. You can follow [this guide](http://ubuntuhandbook.org/index.php/2017/12/install-mpv-0-28-0-in-ubuntu-18-04-16-04/), to install it on ubuntu.
 
-### Windows via `choco`
+### Windows via `choco` 
+
+> Contributed by @CodaTheOtaku
+
+`make sure you are running the Command Prompt in "Run as Adminstrator" mode`
+
+- Using the Chocolatey Package Manager:
+   ```choco install -y git mpv python3 aria2 nodejs```
+- Once these are installed:
+   - ```pip3 install -U git+https://github.com/vn-ki/anime-downloader.git#egg=anime-downloader[cloudflare]```
+- then the commands to view a show would be:
+   - anime watch --provider *Insert provider name* --new
+
+### Windows via `choco` (Method 2)
 
 > Contributed by @1ijack
 
