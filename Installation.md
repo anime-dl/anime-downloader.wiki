@@ -43,7 +43,7 @@ pip install anime-downloader[cloudflare]
 - Once these are installed:
    - ```pip3 install -U git+https://github.com/vn-ki/anime-downloader.git#egg=anime-downloader[cloudflare]```
 - then the commands to view a show would be:
-   - anime watch --provider *Insert provider name* --new
+   - ```anime watch --provider *Insert provider name* --new```
 
 ### Windows via `choco` (Method 2)
 
