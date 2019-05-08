@@ -2,6 +2,8 @@
 
 You can configure the tool to suit your needs by using `config.json`.
 
+[Reference](https://click.palletsprojects.com/en/7.x/api/?highlight=get_app_dir#click.get_app_dir)
+
 This can be found under:
 
 * `~/.config/anime-downloader` on Linux
