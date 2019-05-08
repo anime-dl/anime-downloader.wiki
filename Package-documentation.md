@@ -41,5 +41,5 @@ print(ep.quality)
 print(ep.stream_url)  # stream url for the epiosde.
 print(ep.title)  # title from site. Most probably giberrish
 
-ep.downloader()  # downloads the episode
+ep.download()  # downloads the episode
 ```
