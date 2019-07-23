@@ -31,6 +31,8 @@ Refer [this issue](https://github.com/vn-ki/anime-downloader/issues/205)
 
 ### Linux
 
+For arch users, anime-downloader is available in the AUR.
+
 If you are using linux, you most probably already have python installed.
 
 Type `pip --version` into your terminal. If it says python2, replace all the following `pip` with `pip3`.
