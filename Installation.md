@@ -24,7 +24,7 @@ pip install -U git+https://github.com/vn-ki/anime-downloader.git
 Available on brew
 
 ```
-brew install anime-downloader
+brew install anime-downloader --HEAD
 ```
 
 Refer [this issue](https://github.com/vn-ki/anime-downloader/issues/205)
