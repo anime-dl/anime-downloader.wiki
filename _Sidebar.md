@@ -3,6 +3,7 @@
 - Usage
 	- [dl command](https://github.com/vn-ki/anime-downloader/wiki/dl-command)
 	- [watch command](https://github.com/vn-ki/anime-downloader/wiki/watch-command)
+- [FAQ](https://github.com/vn-ki/anime-downloader/wiki/FAQ)
 - [Configuration](https://github.com/vn-ki/anime-downloader/wiki/Config)
 - [Use as a module](https://github.com/vn-ki/anime-downloader/wiki/Package-documentation)
 - [Development Instructions](https://github.com/vn-ki/anime-downloader/wiki/Development-Instructions)
