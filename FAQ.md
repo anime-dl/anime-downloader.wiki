@@ -15,172 +15,26 @@ A: Replace the backslashes with forward slashes. For example change `C:\Download
 
 Q: **What provider should I choose?**
 
-A: Depends on what you want. Here are all providers. Ping me if there's anything wrong or I should add something.
-
-:heavy_check_mark: and :x: means good and bad. Easier to see than tbumbs up/down emojis and accessible to everyone.
-
-
-
-**Gogoanime** https://gogoanime.io
-
-:heavy_check_mark: Sub and dub
-
-:x: Very unrelibale (The downloads I tested timed out)
-
-*Dev note*:
-Adding more servers from Gogoanime is possible. Quality selection is also possible.
-
-**Kissanime** https://kissanime.ru
-
-:x: Doesn't work (Cloudflare)
-
-:x: Officially not supported
-
-*Dev note*:
-Could probably be possible to revive, using the only server without CAPTCHA
-
-**kisscartoon** https://kisscartoon.is
-
-:x: Doesn't work (Cloudflare)
-
-*Dev note*:
-Could be revived using cloudscraper
-
-**Twist.moe**
-
-:heavy_check_mark: High quality
-
-:heavy_check_mark: Reliable
-
-:x: Has to be downloaded to play
-
-:x: Sub only
-
-:x: No quality selection
-
-:x: Blocked by some ISP:s
-
-**Animepahe** https://animepahe.com
-
-:heavy_check_mark: High quality
-
-:heavy_check_mark: Quality selection 
-
-:x: Sub only
-
-**Animeflv** https://animeflv.net
-
-:x: Doesn't work (Cloudflare)
-
-*Dev note*:
-Could be revived using cloudscraper
-
-**Itsaturday** http://www.itsaturday.com
-
-:x: No anime
-
-:x: Very select amout of shows
-
-:x: No quality selection
-
-:x: Unrelibale
-
-**Animefreak** https://www.animefreak.tv
-
-:x: Sub only 
-
-:x: No quality selection
-
-**Animeflix** https://animeflix.io
-
-:heavy_check_mark: Sub and dub
-
-:x: No quality selection
-
-*Dev note*:
-Quality selection could easily be added
-
-**Dubbedanime** https://dubbedanime.net
-
-:x: Prioritizes dub (without the option to choose sub)
-
-:x: No quality selection
-
-*Dev note*:
-More servers can be added and sub selection is possible
-
-**Animeout** https://animeout.xyz
-
-:x: Sub only 
-
-:x: No quality selection
-
-**Animerush** https://animerush.tv/
-
-:x: Sub only 
-
-:x: No quality selection
-
-**Animesimple** https://animesimple.com
-
-:heavy_check_mark: Sub and dub
-
-:x: No quality selection
-
-**Kickass** https://kickassanime.rs
-
-:heavy_check_mark: Sub and dub
-
-:heavy_check_mark: Large library
-
-:x: No quality selection
-
-:x: Unrelibale with new shows (Not all servers are added)
-
-*Dev note*:
-The haloani extractor should be using recursion instead of a for loop
-
-**Dreamanime** https://dreamanime.fun
-
-:heavy_check_mark: Sub and dub
-
-:x: No quality selection
-
-*Dev note*:
-Server select in config isn't supported
-
-**Ryuanime** https:/ryuanime.com
-
-:heavy_check_mark: Sub and dub
-
-:x: No quality selection
-
-*Dev note*:
-Server select in config isn't supported
-
-**Erai-raws** https://erai-raws.info
-
-:heavy_check_mark: Quality selection 
-
-:x: Sub only 
-
-:x: Small library
-
-**Watchmovie** https://watchmovie.movie
-
-:heavy_check_mark: Movies and TV-series
-
-:heavy_check_mark: Quality selection
-
-:x: Small anime library
-
-**Animekisa** https://animekisa.tv
-
-:heavy_check_mark: Sub and dub
-
-:heavy_check_mark: Quality selection
-
-:x: Gcloud api gives errors when scraping too many episodes
-
-*Dev note*:
-Should probably change the default server
+A: Depends on what you want. Here are all providers. 
+
+| Provider    | Works     | Dub support | Quality Selection | Other notes                                                                                              |
+|-------------|-----------|-------------|-------------------|----------------------------------------------------------------------------------------------------------|
+| Gogoanime   | No        | Yes         | No                | More serves/quality selection is possible. Can be fixed with SelScrape                                   |
+| Kissanime   | No        | Yes         | No                | Can be fixed with SelScrape                                                                              |
+| Kisscartoon | No        | No          | No                | Can be fixed with SelScrape                                                                              |
+| Twist.moe   | Yes       | No          | No                | High quality and fast speeds. Blocked by some ISP:s                                                      |
+| Animepahe   | Yes       | No          | Yes               |                                                                                                          |
+| Animeflv    | No        | No          | No                | Can be fixed with SelScrape                                                                              |
+| Itsaturday  | Yes       | No          | No                | No anime, Very select amout of shows                                                                     |
+| Animefreak  | Yes       | No          | No                |                                                                                                          |
+| Animeflix   | Yes       | Yes         | No                | Quality selection could be added                                                                         |
+| Animeout    | Yes       | No          | No                |                                                                                                          |
+| Animerush   | Yes       | No          | No                |                                                                                                          |
+| Animesimple | Yes       | Yes         | No                |                                                                                                          |
+| Kickass     | Sometimes | Yes         | No                | Unreliable as the servers are very inconsistent                                                          |
+| Dreamanime  | Yes       | Yes         | No                | Server select in config isn't supported                                                                  |
+| Ryuanime    | Yes       | Yes         | No                | Server select in config isn't supported                                                                  |
+| Erai-raws   | Yes       | No          | Yes               | Small library                                                                                            |
+| Watchmovie  | Yes       | Yes         | No                | Got movies and TV-Shows and anime                                                                        |
+| Animekisa   | Sometimes | Yes         | Yes               | Gcloud API gives errors when scraping too many episodes                                                  |
+| Nyaa        | Yes       | Yes         | Yes               | Can give errors if there's no default torrent manager. There's a setting in config to use aria2 instead. |
