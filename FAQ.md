@@ -36,7 +36,7 @@ A: Depends on what you want. Here are all providers.
 | Dreamanime*  | Yes       | Yes         | No                | Needs fallback servers                                                                                  |
 | Ryuanime*    | Yes       | Yes         | No                | Needs fallback servers                                                                                  |
 | Erai-raws    | Yes       | No          | Yes               | Small library                                                                                           |
-| Watchmovie   | Yes       | Yes         | No                | Got movies and TV-Shows and anime                                                                       |
+| Watchmovie   | Yes       | Yes         | No                | Got movies, TV-Shows and anime. More servers could be added                                                                       |
 | Animekisa    | Sometimes | Yes         | Yes               | Gcloud API gives errors when scraping too many episodes                                                 |
 | Nyaa         | Yes       | Yes         | Yes               | Can give errors if there's no default torrent manager There's a setting in config to use aria2 instead. |
 | Animedaisuki | Yes       | No          | No                |                                                                                                         |
