@@ -30,11 +30,13 @@ A: Depends on what you want. Here are all providers.
 | Animeflix   | Yes       | Yes         | No                | Quality selection could be added                                                                         |
 | Animeout    | Yes       | No          | No                |                                                                                                          |
 | Animerush   | Yes       | No          | No                |                                                                                                          |
-| Animesimple | Yes       | Yes         | No                |                                                                                                          |
+| Animesimple*| Yes       | Yes         | No                |                                                                                                          |
 | Kickass     | Sometimes | Yes         | No                | Unreliable as the servers are very inconsistent                                                          |
-| Dreamanime  | Yes       | Yes         | No                | Server select in config isn't supported                                                                  |
-| Ryuanime    | Yes       | Yes         | No                | Server select in config isn't supported                                                                  |
+| Dreamanime* | Yes       | Yes         | No                | Server select in config isn't supported                                                                  |
+| Ryuanime*   | Yes       | Yes         | No                | Server select in config isn't supported                                                                  |
 | Erai-raws   | Yes       | No          | Yes               | Small library                                                                                            |
 | Watchmovie  | Yes       | Yes         | No                | Got movies and TV-Shows and anime                                                                        |
 | Animekisa   | Sometimes | Yes         | Yes               | Gcloud API gives errors when scraping too many episodes                                                  |
 | Nyaa        | Yes       | Yes         | Yes               | Can give errors if there's no default torrent manager. There's a setting in config to use aria2 instead. |
+
+*These are copies and provide the same links and search results. Animesimple is recommended as it supports server select through config.
