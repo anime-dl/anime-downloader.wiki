@@ -27,7 +27,7 @@ A: Depends on what you want. Here are all providers.
 | Animeflv     | No        | No          | No                | Can be fixed with SelScrape                                                                             |
 | Itsaturday   | Yes       | No          | No                | No anime, Very select amout of shows                                                                    |
 | Animefreak   | Yes       | No          | No                |                                                                                                         |
-| Animeflix    | Yes       | Yes         | No                | Quality selection could be added                                                                        |
+| Animeflix    | Yes       | Yes         | No                | Quality selection could be added. Very slow                                                                        |
 | Dubbedanime  | Yes       | Yes         | No                |                                                                                                         |
 | Animeout     | Yes       | No          | No                |                                                                                                         |
 | Animerush    | Yes       | No          | No                |                                                                                                         |
