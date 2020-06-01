@@ -19,11 +19,11 @@ A: Depends on what you want. Here are all providers.
 
 | Provider                                  | Works     | Dub support | Quality Selection | Other notes                                                                                             |
 |-------------------------------------------|-----------|-------------|-------------------|---------------------------------------------------------------------------------------------------------|
-| [Gogoanime](https://gogoanime.io)         | No        | Yes         | No                | More serves/quality selection is possible. Can be fixed with SelScrape                                  |
+| [Gogoanime](https://gogoanime.io)         | Yes       | Yes         | No                | More serves/quality selection is possible. Can be fixed with SelScrape                                  |
 | [Kissanime](https://kissanime.ru)         | No        | Yes         | No                | Can be fixed with SelScrape                                                                             |
 | [Kisscartoon](https://kisscartoon.is)     | No        | No          | No                | Can be fixed with SelScrape                                                                             |
 | [Twist.moe](https://twist.moe)            | Yes       | No          | No                | High quality and fast speeds. Blocked by some ISP:s. Can not be streamed (using the `--play` flag).         |
-| [Animepahe](https://animepahe.com)        | No        | No          | Yes               |                                                                                                         |
+| [Animepahe](https://animepahe.com)        | Yes       | No          | Yes               |                                                                                                         |
 | [Animeflv](https://animeflv.net)          | No        | No          | No                | Can be fixed with SelScrape                                                                             |
 | [Itsaturday](http://www.itsaturday.com)   | Yes       | No          | No                | No anime, Very select amout of shows                                                                    |
 | [Animefreak](https://www.animefreak.tv)   | Yes       | No          | No                |                                                                                                         |
