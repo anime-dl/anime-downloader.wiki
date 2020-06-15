@@ -20,10 +20,10 @@ A: Depends on what you want. Here are all providers.
 | Provider                                  | Works     | Dub support | Quality Selection | Other notes                                                                                             |
 |-------------------------------------------|-----------|-------------|-------------------|---------------------------------------------------------------------------------------------------------|
 | [Gogoanime](https://gogoanime.io)         | Yes       | Yes         | No                | More serves/quality selection is possible. Can be fixed with SelScrape                                  |
-| [Kissanime](https://kissanime.ru)         | No        | Yes         | No                | Can be fixed with SelScrape                                                                             |
-| [Kisscartoon](https://kisscartoon.is)     | No        | No          | No                | Can be fixed with SelScrape                                                                             |
-| [Twist.moe](https://twist.moe)            | Yes       | No          | No                | High quality and fast speeds. Blocked by some ISP:s. Can not be streamed (using the `--play` flag).         |
-| [Animepahe](https://animepahe.com)        | Yes       | No          | Yes               |                                                                                                         |
+| [Kissanime](https://kissanime.ru)         | No        | Yes         | No                | Fix will get merged soon                                                                                |
+| [Kisscartoon](https://kisscartoon.is)     | Yes       | No          | No                | Needs selenium                                                                                          |
+| [Twist.moe](https://twist.moe)            | Yes       | No          | No                | High quality and fast speeds. Blocked by some ISP:s. Can not be streamed (using the `--play` flag).     |
+| [Animepahe](https://animepahe.com)        | Mostly    | No          | Yes               |                                                                                                         |
 | [Animeflv](https://animeflv.net)          | No        | No          | No                | Can be fixed with SelScrape                                                                             |
 | [Itsaturday](http://www.itsaturday.com)   | Yes       | No          | No                | No anime, Very select amout of shows                                                                    |
 | [Animefreak](https://www.animefreak.tv)   | Yes       | No          | No                |                                                                                                         |
@@ -40,5 +40,7 @@ A: Depends on what you want. Here are all providers.
 | [Animekisa](https://animekisa.tv)         | Sometimes | Yes         | Yes               | Gcloud API gives errors when scraping too many episodes                                                 |
 | [Nyaa](https://nyaa.si/)                  | Yes       | Yes         | Yes               | Can give errors if there's no default torrent manager There's a setting in config to use aria2 instead. |
 | [Animedaisuki](https://animedaisuki.moe/) | Yes       | No          | No                |                                                                                                         |
+| [Animevibe](https://animevibe.tv/)        | Yes       | Yes         | No                |                                                                                                         |
+| [Yify](https://yify.mx/)                  | Yes       | No          | No                | Small anime library                                                                                     |
 
 *These are copies and provide the same links and search results. Animesimple is recommended as it supports server select through config.
