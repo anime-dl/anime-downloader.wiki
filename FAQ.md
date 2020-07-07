@@ -42,5 +42,9 @@ A: Depends on what you want. Here are all providers.
 | [Animedaisuki](https://animedaisuki.moe/) | Yes       | No          | No                |                                                                                                         |
 | [Animevibe](https://animevibe.tv/)        | Yes       | Yes         | No                |                                                                                                         |
 | [Yify](https://yify.mx/)                  | Yes       | No          | No                | Small anime library                                                                                     |
+| [Animefree](https://kissanimefree.xyz)    | Yes       | Yes         | No                | Quality selection can get added                                                                         |
+| [Vostfree](https://vostfree.com)          | Yes       | Yes         | No                | French site                                                                                             |
+| [Voiranime](https://voiranime.com/)       | Yes       | Yes         | No                | French site. More extractors can get added.                                                             |
+| [Vidstream](https://vidstreaming.io/)     | Yes       | Yes         | No                | Big library                                                                                             |
 
 *These are copies and provide the same links and search results. Animesimple is recommended as it supports server select through config.
