@@ -65,6 +65,11 @@ anime dl 'https://www7.9anime.is/watch/fullmetal-alchemist-brotherhood.0r7/j69y9
 anime dl 'https://www7.9anime.is/watch/fullmetal-alchemist-brotherhood.0r7/j69y93' --episodes 1:21
 ```
 
+- To download the latest episode of Fullmetal Alchemist: Brotherhood
+```
+anime dl 'https://www7.9anime.is/watch/fullmetal-alchemist-brotherhood.0r7/j69y93' --episodes 0
+```
+
 - To get stream url of Fullmetal Alchemist: Brotherhood episode 1.
 ```
 anime dl 'https://www7.9anime.is/watch/fullmetal-alchemist-brotherhood.0r7/j69y93' --url --episodes 1
